@@ -8,7 +8,7 @@ import {
 } from "react-leaflet";
 
 import "leaflet/dist/leaflet.css";
-import "./ExploreMap.css";
+import "./exploremap.css";
 
 // BHUNIVA Hyderabad locations
 const locations = [

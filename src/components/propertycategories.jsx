@@ -1,6 +1,6 @@
 
 import React from "react";
-import "./PropertyCategories.css";
+import "./propertycategories.css";
 
 const categories = [
   {
